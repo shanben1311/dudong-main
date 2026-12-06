@@ -1,12 +1,12 @@
 {
- "version": "1.9.87",
- "notes": "自动同步：docs/规范与内容更新",
+ "version": "1.9.86",
+ "notes": "OTA 外网升级包强校验与失败回滚：七项预校验 + SHA-256 内容校验 + 上一版快照自动恢复",
  "file": "latest.json.gz",
- "tag": "v1.9.87",
- "size": 11730856,
- "rawSize": 86278755,
- "sha256": "18e58639473101a8e8c0b14f0f8beffe97642309fa336b974d35c2bce34b87cc",
- "rawSha256": "593363ecc60b26e3bfb3dd0b54be42ebe471737eaa5fbd97fd5f10860c48931f",
+ "tag": "v1.9.86",
+ "size": 11730862,
+ "rawSize": 86278828,
+ "sha256": "e80029ff2ad059a8a73ad389510b3fbb8f998329f591ba2b2b4b960706171b17",
+ "rawSha256": "595489f44de4c887346965e893a3612d3a381c91eb42f0552be5fec008fe37ce",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -126,5 +126,5 @@
   "assets/js/ui3.js"
  ],
  "count": 116,
- "at": "2026-12-06T05:13:52.618Z"
+ "at": "2026-12-06T05:15:32.292Z"
 }
