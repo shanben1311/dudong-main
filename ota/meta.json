@@ -1,0 +1,10 @@
+{
+ "version": "1.9.84",
+ "notes": "外网通道改 tag + @latest 解析，绕开 jsDelivr 对 @main 的长缓存",
+ "file": "latest.json.gz",
+ "tag": "v1.9.84",
+ "size": 11727147,
+ "rawSize": 86268118,
+ "count": 116,
+ "at": "2026-12-06T04:20:12.251Z"
+}
