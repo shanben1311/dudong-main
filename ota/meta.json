@@ -1,13 +1,13 @@
 {
- "version": "1.9.150",
- "notes": "App v1.9.150",
+ "version": "1.9.151",
+ "notes": "v1.9.151 GitHub 整包换 pack-<版本> 文件名 + jsDelivr 优先 + 撤掉我的质疑/清空数据入口",
  "file": "latest.json.gz",
- "tag": "v1.9.150",
- "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.150/latest.json.gz",
- "size": 12942954,
- "rawSize": 94092728,
- "sha256": "ac96e89d78e4c77cc54994e682060592ed1f19820e050845d15f6851d142b9e5",
- "rawSha256": "8cc58f2965caf6a16af60feadc105958c39005ce4f744d0d588bce0a444b0404",
+ "tag": "v1.9.151",
+ "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.151/latest.json.gz",
+ "size": 12943451,
+ "rawSize": 94093381,
+ "sha256": "5125010d78de1e5a477836cbfa94cb46e09574ebc73f3daf9ea2f9cf50421962",
+ "rawSha256": "372645efbd93b1642a2ddb412b8777edd5141e4b281e3e0de7705231cb21e556",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -142,5 +142,5 @@
   "assets/js/ui3.js"
  ],
  "count": 131,
- "at": "2026-12-08T15:05:19.822Z"
+ "at": "2026-12-08T15:15:20.770Z"
 }
