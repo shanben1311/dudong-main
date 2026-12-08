@@ -1,13 +1,13 @@
 {
- "version": "1.9.151",
- "notes": "v1.9.151 GitHub 整包换 pack-<版本> 文件名 + jsDelivr 优先 + 撤掉我的质疑/清空数据入口",
+ "version": "1.9.152",
+ "notes": "外网设备心跳进 NAS 在线列表；设备名固定取机型",
  "file": "latest.json.gz",
- "tag": "v1.9.151",
- "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.151/latest.json.gz",
- "size": 12943451,
- "rawSize": 94093381,
- "sha256": "5125010d78de1e5a477836cbfa94cb46e09574ebc73f3daf9ea2f9cf50421962",
- "rawSha256": "372645efbd93b1642a2ddb412b8777edd5141e4b281e3e0de7705231cb21e556",
+ "tag": "v1.9.152",
+ "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.152/latest.json.gz",
+ "size": 12934884,
+ "rawSize": 94078854,
+ "sha256": "be261b67f4d2a47059544e0b0b610486e1ee78ad4e956c3a7e13815aa1d4d20e",
+ "rawSha256": "d8f4e701a5db701e799fb260a4ba321adaf1d71dcdb09f49a905618bd9b12f36",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -135,12 +135,11 @@
   "assets/js/expfb.js",
   "assets/js/notify.js",
   "assets/js/owlwatch.js",
-  "assets/js/manual.js",
   "assets/js/toy-theme.js",
   "assets/js/app.js",
   "assets/js/toy-proto.js",
   "assets/js/ui3.js"
  ],
- "count": 131,
- "at": "2026-12-08T15:15:20.770Z"
+ "count": 130,
+ "at": "2026-12-08T15:47:27.555Z"
 }
