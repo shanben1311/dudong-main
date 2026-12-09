@@ -1,13 +1,13 @@
 {
- "version": "1.9.155",
- "notes": "讲义回到安装包：包内 psgnotes.js 完整 13 篇（讲义随 APK/OTA 走、离线可用），撤回 v1.9.154 的后台同步方案 + 外网设备心跳",
+ "version": "1.9.156",
+ "notes": "谐音：hours 奥尔兹、双元音与辅音连缀补字（阿兹→奥尔兹）；整句朗读改走在线整句语音，逐词兜底词间空档收紧；版本页「立即下载安装包」手动点不再静默",
  "file": "latest.json.gz",
- "tag": "v1.9.155",
- "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.155/latest.json.gz",
- "size": 12938095,
- "rawSize": 94084560,
- "sha256": "a85dba91860d4eb22dd4088e5ff85d3782d124c6e0ba9698380517c7931523fb",
- "rawSha256": "2326e7ba41eccc8533ce527c615794215ce45e235f31fb2d0f7ed76452ad3464",
+ "tag": "v1.9.156",
+ "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.156/latest.json.gz",
+ "size": 12942992,
+ "rawSize": 94103537,
+ "sha256": "33ad30c7881d971f581226a74bcfa3574d1a157ef6e814808f1277a9d2aab7ee",
+ "rawSha256": "153f102ce24862dcbdc5bdf642c86d981a4524151062d3e36e600a55050139ce",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -141,5 +141,5 @@
   "assets/js/ui3.js"
  ],
  "count": 130,
- "at": "2026-12-09T02:19:27.353Z"
+ "at": "2026-12-09T07:26:10.467Z"
 }
