@@ -1,13 +1,13 @@
 {
- "version": "1.9.169",
- "notes": "自动同步：docs/规范与内容更新",
+ "version": "1.9.170",
+ "notes": "修暗色诊断弹窗与安装包三态/单次安装器",
  "file": "latest.json.gz",
- "tag": "v1.9.169",
- "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.169/latest.json.gz",
- "size": 14163275,
- "rawSize": 95848420,
- "sha256": "141f7ac186be6f24fa07aa2d2ec365ba5a0cf8b7fa255d580e0f110498307fe8",
- "rawSha256": "07e7ec4892129ff72e319c1def1a6a44e5ab6093654c4b96a8394bb701703b90",
+ "tag": "v1.9.170",
+ "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.170/latest.json.gz",
+ "size": 14163819,
+ "rawSize": 95849897,
+ "sha256": "18a4289028b32342b533c0b5f54bbf888c52dd0d9475ac3d315235b618a1c574",
+ "rawSha256": "03ba0f1c844a42d7519bb3d381dc24401dc4610e350de4a392c2300e2c63f91c",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -151,5 +151,5 @@
   "assets/js/ui3.js"
  ],
  "count": 140,
- "at": "2026-12-09T14:32:03.815Z"
+ "at": "2026-12-09T14:41:32.847Z"
 }
