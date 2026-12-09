@@ -1,13 +1,13 @@
 {
- "version": "1.9.152",
- "notes": "外网设备心跳进 NAS 在线列表；设备名固定取机型",
+ "version": "1.9.155",
+ "notes": "讲义回到安装包：包内 psgnotes.js 完整 13 篇（讲义随 APK/OTA 走、离线可用），撤回 v1.9.154 的后台同步方案 + 外网设备心跳",
  "file": "latest.json.gz",
- "tag": "v1.9.152",
- "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.152/latest.json.gz",
- "size": 12934884,
- "rawSize": 94078854,
- "sha256": "be261b67f4d2a47059544e0b0b610486e1ee78ad4e956c3a7e13815aa1d4d20e",
- "rawSha256": "d8f4e701a5db701e799fb260a4ba321adaf1d71dcdb09f49a905618bd9b12f36",
+ "tag": "v1.9.155",
+ "url": "https://github.com/shanben1311/dudong-main/releases/download/v1.9.155/latest.json.gz",
+ "size": 12938095,
+ "rawSize": 94084560,
+ "sha256": "a85dba91860d4eb22dd4088e5ff85d3782d124c6e0ba9698380517c7931523fb",
+ "rawSha256": "2326e7ba41eccc8533ce527c615794215ce45e235f31fb2d0f7ed76452ad3464",
  "paths": [
   "assets/js/data/topics.js",
   "assets/js/data/topics.dag.js",
@@ -141,5 +141,5 @@
   "assets/js/ui3.js"
  ],
  "count": 130,
- "at": "2026-12-08T15:47:27.555Z"
+ "at": "2026-12-09T02:19:27.353Z"
 }
